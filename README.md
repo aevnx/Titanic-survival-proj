@@ -10,8 +10,8 @@
 
 | S. No. | Student Name | Roll Number |
 | :---: | :--- | :---: |
-| 1 | **Anmol Trivedi** | `2601010012` |
-| 2 | **Avnish** | `2601010004` |
+| 1 | **Avnish Kumar** | `2601010004` |
+| 2 | **Anmol trivedi** | `2601010012` |
 | 3 | **Tushar Raghav** | `2601010007` |
 | 4 | **Nitin Nehra** | `2601010034` |
 | 5 | **Avika Kohli** | `2601010030` |
@@ -19,7 +19,7 @@
 - **Faculty Supervisor:** Dr. Ravinder Beniwal, Assistant Professor, School of Engineering and Technology
 - **Academic Term:** November 2026 (First Year, Semester – I)
 - **Domain / Dataset:** Maritime History / Seaborn Titanic Passenger Manifest (`891` records × `15` attributes)
-- **Repository:** [https://github.com/DWUO/TITANIC-PASSENGER-SURVIVAL-ANALYSIS](https://github.com/DWUO/TITANIC-PASSENGER-SURVIVAL-ANALYSIS)
+- **Repository:** [https://github.com/DWUO/TITANIC-PASSENGER-SURVIVAL-ANALYSIS](https://github.com/aevnx/Titanic-survival-proj)
 
 ---
 
